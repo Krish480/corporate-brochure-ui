@@ -9,69 +9,85 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
   <link rel="stylesheet" href="style.css">
   <title>CIA Brochure</title>
 </head>
 
 <body>
 
-  <div class="container py-3">
+
+  <!-- Header -->
+  <Header class="container py-3">
     <div class="d-flex justify-content-between align-items-center">
       <img src="assets/logo1.png" class="top-logo">
       <img src="assets/logo2.png" class="top-logo">
     </div>
-  </div>
+  </Header>
 
   <!-- Hero Section-->
   <section class="hero-section">
     <div class="hero-overlay">
-      <div class="container d-flex flex-column hero-inner">
+      <div class="container-fluid h-100 d-flex flex-column justify-content-between">
 
-        <div class="row">
-          <div class="col-md-6 text-white">
-            <h1 class="fw-bold hero-title">
-              Certified Internal Auditor® (CIA®)
-            </h1>
+        <div class="container pt-4">
+          <div class="row align-items-center">
+            <div class="col-lg-6 col-md-8 col-sm-12 text-white">
 
-            <p class="hero-pill mt-3">
-              CIA® is the only globally recognized certification for internal auditors
-            </p>
+              <h1 class="fw-bold hero-title">
+                Certified Internal Auditor® (CIA®)
+              </h1>
 
-            <div class="d-flex align-items-center gap-3 mt-4">
-              <h4 class="fw-semibold mb-0">
-                CIA® Prep Program <br> & Exam Support
-              </h4>
+              <p class="hero-pill mt-3">
+                CIA® is the only globally recognized certification for internal auditors
+              </p>
 
-              <img src="assets/CIA_logo.png" class="cia-badge">
+              <div class="d-flex align-items-center gap-3 mt-4 flex-wrap">
+                <h4 class="fw-semibold mb-0">
+                  CIA® Prep Program <br class="d-none d-md-block"> & Exam Support
+                </h4>
+                <img src="assets/CIA_logo.png" class="cia-badge">
+              </div>
+
             </div>
           </div>
         </div>
 
-        <div class="giap-box mt-auto">
-          <div class="container">
+        <div class="giap-box">
+          <div class="container py-4">
 
             <h4 class="fw-bold text-white">
               Global Internal Auditor Program (GIAP)
             </h4>
+
             <p class="text-white-50 mb-3">
               International Knowledge Partners
             </p>
 
-            <div class="d-flex gap-3 mb-4">
+            <div class="d-flex flex-wrap gap-3 mb-4">
               <img src="assets/kpmg-logo.jpg" class="logo-pill">
               <img src="assets/Grant_Thornton_logo_PNG_(1).png" class="logo-pill">
               <img src="assets/gleim_logo.jpg" class="logo-pill">
             </div>
 
-            <div class="row align-items-center">
-              <div class="col-md-4">
+            <div class="row align-items-center gy-3">
+              <div class="col-lg-4 col-md-5 col-sm-12">
                 <div class="info-card">
-                  <p class="mb-1">🎥 Virtual-Live</p>
-                  <p class="mb-0">📅 10 Months</p>
+                  <p class="mb-1 d-flex align-items-center gap-2">
+                    <i class="fa-solid fa-person-chalkboard text-warning"></i>
+                    Virtual-Live
+                  </p>
+                  <p class="mb-0 d-flex align-items-center gap-2">
+                    <i class="fa-regular fa-calendar text-warning"></i>
+                    10 Months
+                  </p>
                 </div>
               </div>
 
-              <div class="col-md-8 text-white mt-3 mt-md-0">
+              <div class="col-lg-8 col-md-7 col-sm-12 text-white">
                 Being a <strong>CIA®</strong> means you can confidently
                 <strong>perform any audit</strong>, for
                 <strong>anyone, anywhere</strong> around the world.
@@ -79,13 +95,608 @@
             </div>
 
           </div>
-
         </div>
 
       </div>
     </div>
   </section>
 
+
+  <div class="bottom-strip"></div>
+
+  <!-- About Section -->
+  <section class="about-section">
+
+    <div class="container">
+
+      <h2 class="section-title">
+        About <span>CIA®</span>
+      </h2>
+
+      <p class="text-muted mt-3">
+        With constant changes in the corporate tax regime, legislation, mergers,
+        and compliance, internal auditors are in greater demand than ever.
+      </p>
+
+      <p class="certified-fact mt-3">
+        Certified Fact:
+      </p>
+
+      <p>
+        With <strong>50 years</strong> of history as the only globally recognized
+        certification for internal auditors, the Certified Internal Auditor (CIA®)
+        designation proves that you:
+      </p>
+
+      <ul class="cia-points">
+        <li>
+          Possess current knowledge of the IIA's International Professional
+          Practices Framework (IPPF) and demonstrate appropriate use
+        </li>
+        <li>
+          Are able to perform an audit engagement in conformance with the
+          International Standards for the Professional Practice of Internal Auditing
+        </li>
+        <li>
+          Understand organizational governance and can apply tools and techniques
+          to evaluate risks and controls
+        </li>
+        <li>
+          Can apply the business, IT, and management acumen needed for internal auditing
+        </li>
+      </ul>
+
+      <h2 class="section-title mt-5">
+        About <span>IIA</span>
+      </h2>
+
+      <div class="row align-items-start mt-3 g-3">
+        <div class="col-md-2 col-12 text-md-start text-center">
+          <img src="assets/logo2.png" class="img-fluid" style="max-width:140px;">
+        </div>
+
+        <div class="col-md-10 col-12">
+          <p>
+            The Institute of Internal Auditors (IIA), <strong>established in 1941</strong>,
+            is the internal audit profession’s globally recognized advocate, educator,
+            standard setter, and certifying body.
+          </p>
+
+          <p>
+            The Certified Internal Auditor® (CIA®) designation, offered by the IIA since
+            1974, is the only globally recognized certification for internal auditors.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="stats-section">
+      <div class="container text-center text-white">
+
+        <h3 class="mb-5 fw-semibold">
+          Globally Recognized and Relevant
+        </h3>
+
+        <div class="row justify-content-center gy-4">
+
+          <div class="col-lg-3 col-md-3 col-6">
+            <div class="stat-item">
+              <div class="stat-icon">
+                <img src="assets/fireworks.png" class="img-fluid" style="max-width:55px;">
+              </div>
+              <h4>80+</h4>
+              <p>Years of<br>Existence</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-3 col-6">
+            <div class="stat-item">
+              <div class="stat-icon">
+                <img src="assets/group.png" class="img-fluid" style="max-width:55px;">
+              </div>
+              <h4>2,43,000+</h4>
+              <p>IIA<br>Members</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-3 col-6">
+            <div class="stat-item">
+              <div class="stat-icon">
+                <img src="assets/certified.png" class="img-fluid" style="max-width:55px;">
+              </div>
+              <h4>2,00,000+</h4>
+              <p>Certified<br>Internal Auditors</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-3 col-6">
+            <div class="stat-item">
+              <div class="stat-icon">
+                <img src="assets/worldwide.png" class="img-fluid" style="max-width:55px;">
+              </div>
+              <h4>170+</h4>
+              <p>Countries</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <div class="bottom-strip"></div>
+
+  <!-- Cetified section -->
+  <section class="certified-section">
+    <div class="container">
+      <h2 class="page-title">
+        Why Become <span>Certified?</span>
+      </h2>
+
+      <p class="intro-text">
+        Becoming a Certified Internal Auditor® (CIA®) is one of the most effective
+        ways to demonstrate your knowledge, skills, and professional commitment.
+        The CIA® credential enables professionals to confidently perform internal
+        audits for any organization, anywhere in the world.
+      </p>
+
+      <p class="sub-heading">
+        In the simplest terms…
+      </p>
+
+      <div class="row">
+        <div class="col-md-6">
+          <ul class="point-list">
+            <li>Enhance professional credibility and industry respect</li>
+            <li>Increase career advancement and long-term earning potential</li>
+          </ul>
+        </div>
+
+        <div class="col-md-6">
+          <ul class="point-list">
+            <li>Sharpen auditing skills and technical proficiency</li>
+            <li>Demonstrate strong understanding and professional commitment</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="highlight-strip highlight-strip-after">
+      <div class="container">
+        <p>
+          According to the IIA’s Internal Audit Compensation Study (2017),
+          professionals holding the CIA® certification earn
+          <strong>approximately 51% more</strong> than those without the certification.
+        </p>
+      </div>
+    </div>
+
+    <div class="page-section">
+
+      <div class="container">
+
+        <h2 class="page-title mt-3">
+          Eligibility
+        </h2>
+
+        <div class="table-responsive">
+          <table class="table eligibility-table">
+            <thead>
+              <tr>
+                <th> <img src="assets/training.png" alt="Educational Requirements" class="img-fluid ms-2" width="40px">
+                  Educational Requirements</th>
+                <th> <img src="assets/profile.png" alt="Work Experience" class="img-fluid ms-2" width="40px"> Work
+                  Experience</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Bachelor’s Degree (or equivalent)</td>
+                <td>2 years of internal audit experience (or equivalent)</td>
+              </tr>
+              <tr>
+                <td>Master’s Degree (or equivalent)</td>
+                <td>1 year of internal audit experience (or equivalent)</td>
+              </tr>
+              <tr>
+                <td>Active Internal Audit Practitioner Designation Holder</td>
+                <td>5 years of internal audit experience (or equivalent)</td>
+              </tr>
+              <tr>
+                <td>5 years of Internal Audit Experience</td>
+                <td>No additional experience required</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+
+      <div>
+        <div class="highlight-strip">
+          <div class="container">
+            <p>
+              CAs and CA-first attempt candidates seeking Professional Credibility and Global Career Opportunities can
+              apply.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-strip">
+
+        <!-- Purple thin strip -->
+        <div class="footer-top text-center">
+          Students can take CIA® exams while pursuing college studies
+        </div>
+
+        <!-- Orange contact bar -->
+        <div class="footer-contact">
+          <div class="container d-flex justify-content-between align-items-center">
+
+            <span class="contact-left">
+              Contact NSE Academy to Know More
+            </span>
+
+            <span class="contact-right">
+              <i class="fa-solid fa-phone"></i> 8655647412
+              &nbsp;&nbsp;&nbsp;
+              <i class="fa-solid fa-envelope"></i> pratikshak@nse.co.in
+            </span>
+
+          </div>
+        </div>
+
+      </div>
+
+
+    </div>
+  </section>
+
+  <div class="bottom-strip" style="margin-top: 50px;"></div>
+
+  <!-- CIA Growth Trend Section -->
+  <section class="cia-growth-section mt-5">
+
+    <div class="growth-section">
+      <div class="container">
+
+        <h2 class="growth-title">CIA Growth Trend</h2>
+
+        <div class="timeline">
+          <div class="time-item">
+            <span class="year">1947</span>
+            <span class="count">8,037</span>
+          </div>
+          <div class="time-item">
+            <span class="year">1990</span>
+            <span class="count">17,276</span>
+          </div>
+          <div class="time-item">
+            <span class="year">2000</span>
+            <span class="count">32,143</span>
+          </div>
+          <div class="time-item highlight">
+            <span class="year">2010</span>
+            <span class="count">98,552</span>
+          </div>
+          <div class="time-item">
+            <span class="year">2019</span>
+            <span class="count">1,63,700</span>
+          </div>
+          <div class="time-item">
+            <span class="year">2023</span>
+            <span class="count">1,85,000+</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <section class="industry-section py-5">
+      <div class="container text-center">
+
+        <h2 class="industry-title mb-4">
+          CIAs Add Value Across All Industries
+        </h2>
+
+        <img src="assets/industry_diagram.jpg" alt="CIAs Add Value Across All Industries"
+          class="img-fluid industry-image">
+
+      </div>
+    </section>
+
+
+  </section>
+
+
+  <div class="bottom-strip"></div>
+
+  <!-- How to get Certified section -->
+  <section class="certify-section">
+    <div class="container">
+
+      <h2 class="certify-title">
+        How to get <span>Certified?</span>
+      </h2>
+
+      <h3 class="certify-subtitle">
+        Global Internal Auditor Program (GIAP)
+      </h3>
+
+      <p class="certify-tag">Preparatory Program for CIA®</p>
+
+      <div class="row mt-4 gy-4">
+
+        <div class="col-lg-7 col-md-12">
+
+          <p class="certify-text">
+            GIAP, designed by NSE Academy in collaboration with IIA India, is a learning
+            pathway and prepares participants for the Certified Internal Auditors (CIA®)
+            certification exams. The GIAP begins with certificate courses aimed at
+            enhancing your skillset and complementing your journey towards becoming a CIA®.
+          </p>
+
+          <p class="certify-text">
+            The program is delivered by experienced professionals who are practitioners
+            and CIAs themselves. The virtual live sessions equip participants with the
+            necessary auditing skills from basic to advanced levels and practical
+            application knowledge, ensuring you are well-prepared for the journey as a CIA®.
+          </p>
+
+          <ul class="certify-points">
+            <li>
+              <img src="assets/social.png">
+              <span><strong>Live-Online</strong> Weekend Batch</span>
+            </li>
+            <li>
+              <img src="assets/clock.png">
+              <span><strong>100+</strong> Hours of Interactive Session</span>
+            </li>
+            <li>
+              <img src="assets/training.png">
+              <span>Coaching by a <strong>qualified CIA</strong> and seasoned industry professionals</span>
+            </li>
+            <li>
+              <img src="assets/notes.png">
+              <span><strong>GLEIM</strong> preparatory material</span>
+            </li>
+            <li>
+              <img src="assets/profile.png">
+              <span><strong>Exam Preparation</strong> Strategies</span>
+            </li>
+          </ul>
+
+        </div>
+
+        <div class="col-lg-5 col-md-12">
+
+          <div class="market-box mb-4">
+            <div class="market-head">
+              <img src="assets/search-analysis.png">
+              <h4>Market Analysis</h4>
+            </div>
+
+            <p>
+              The global Internal Audit Service market was valued at
+              <strong class="highlight">USD 33070 million</strong> in 2023 and is anticipated to reach
+              <strong class="highlight">USD 51480 million</strong> by 2030, witnessing a
+              <strong class="highlight">CAGR of 6.5%</strong> during the forecast period 2024-2030.
+            </p>
+
+            <span class="market-source">
+              Source: https://www.linkedin.com/pulse/internal-audit-services-market-2024-growth-trends-forecast/
+            </span>
+          </div>
+
+          <div class="partner-box flex-wrap">
+            <img src="assets/kpmg-logo.jpg">
+            <img src="assets/gleim_logo.jpg">
+            <img src="assets/Grant_Thornton_logo_PNG_(1).png">
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <div class="bottom-strip"></div>
+
+  <!-- Schedule Section -->
+  <section class="schedule-section">
+
+    <div class="container">
+
+      <h2 class="schedule-title">
+        Program <span>Schedule & Structure</span>
+      </h2>
+
+      <div class="schedule-info mb-3">
+        <p><i class="fa-regular fa-clock"></i> <strong>Total Duration:</strong> 10 Months</p>
+        <p><i class="fa-regular fa-calendar"></i> <strong>Sessions:</strong> On Weekends</p>
+      </div>
+
+      <div class="schedule-flow">
+
+        <div class="flow-box">
+          <div class="flow-head">Month 1 - 4</div>
+          <p>
+            Primers<br>+<br>
+            CIA Part 1<br>
+            (Essentials of Internal Auditing)<br>+<br>
+            Part 1 Exam
+          </p>
+        </div>
+
+        <div class="flow-arrow d-none d-md-flex">
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+
+        <div class="flow-box">
+          <div class="flow-head">Month 4 - 7</div>
+          <p>
+            CIA Part 2<br>
+            (Practice of Internal Auditing)<br>+<br>
+            Part 2 Exam
+          </p>
+        </div>
+
+        <div class="flow-arrow d-none d-md-flex">
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+
+        <div class="flow-box">
+          <div class="flow-head">Month 7 - 10</div>
+          <p>
+            CIA Part 3<br>
+            (Business Knowledge of Internal Auditing)<br>+<br>
+            Part 3 Exam
+          </p>
+        </div>
+
+        <div class="flow-arrow d-none d-md-flex">
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+
+        <div class="final-circle">
+          <img src="assets/graduated.png">
+          <p>
+            Participants guided to appear for CIA Certification
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="testimonial-section">
+
+      <div class="container">
+
+        <div class="testimonial-content">
+          <p class="quote">
+            <i class="fa-solid fa-quote-left"></i>
+            My CIA sets me apart from my peers and shows that I can make a difference.
+            <i class="fa-solid fa-quote-right"></i>
+          </p>
+
+          <p class="author">
+            <span class="highlight-name">– Ahmed Bassiouni, CIA, QIAL</span><br>
+            United Arab Emirates | CIA Since 2009
+          </p>
+        </div>
+
+        <div class="testimonial-image">
+          <img src="assets/Mr_Ahmad.png">
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <div class="bottom-strip"></div>
+
+  <!-- NSE Academy advantage section -->
+  <section class="advantage-section">
+
+    <div class="advantage-hero">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+
+          <div class="col-lg-6 col-md-12">
+            <h2 class="adv-title">
+              NSE Academy <span>Advantage</span>
+            </h2>
+
+            <div class="adv-box">
+              <h4>Experience what it’s like to sit for CIA® Exam.</h4>
+              <p>
+                Take <strong>CIA® mock exam drill</strong> at one of our
+                <strong>test centres across India.</strong>
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-6 col-md-12 text-lg-end text-center">
+            <img src="assets/exam-writing.avif" class="adv-image" alt="Exam">
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="container adv-content">
+
+      <ul class="adv-list">
+        <li>
+          <strong>10 Additional Certificate Courses</strong> in upcoming topics for internal audit –
+          <ul>
+            <li>IT Risk and Governance by AICPA & CIMA</li>
+            <li>Gen AI for Accounting & Auditing by NSE Academy</li>
+            <li>Essential Workplace Skills – Bootcamp in MS Excel by Grant Thornton and Behavioural Skills courses</li>
+          </ul>
+        </li>
+
+        <li><strong>Joint Certificate of Completion</strong> for each additional course</li>
+        <li><strong>Program Council</strong> for program advocacy, internal auditor career path</li>
+        <li><strong>Master Class</strong> from Industry Veterans</li>
+        <li><strong>Exam Drill</strong></li>
+        <li><strong>1 Year Access</strong> to recorded sessions</li>
+        <li><strong>All Inclusive Package</strong> (Includes IIA Exam and IIA India Membership fee)</li>
+      </ul>
+
+    </div>
+
+    <div class="ideal-section">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+
+          <div class="col-lg-7 col-md-12">
+            <h3>Ideal For</h3>
+
+            <div class="ideal-grid">
+              <span>Internal Auditor</span>
+              <span>Chief Audit Executive (CAE)</span>
+              <span>Financial Analyst</span>
+              <span>Chief Financial Controller</span>
+              <span>Financial Risk Manager</span>
+              <span>Chief Financial Officer (CFO)</span>
+              <span>Chartered Accountant</span>
+              <span>Independent Consultants</span>
+              <span>Cost Accountant</span>
+              <span>PG Students</span>
+              <span>Company Secretary</span>
+            </div>
+          </div>
+
+          <div class="col-lg-5 col-md-12 text-lg-end text-center">
+            <img src="assets/Person.png" class="ideal-image" alt="Professional">
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+
+  <div class="bottom-strip"></div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
 </body>
 
 </html>
