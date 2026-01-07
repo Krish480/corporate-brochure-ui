@@ -721,3 +721,14 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Lazy Loading Images */
+.lazy-img {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.lazy-img.loaded {
+  opacity: 1;
+}
